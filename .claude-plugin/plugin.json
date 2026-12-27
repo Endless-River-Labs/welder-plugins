@@ -1,6 +1,6 @@
 {
   "name": "welder-social-manager",
-  "version": "1.3.1",
+  "version": "1.3.2",
   "description": "Post what you make with Claude to TikTok, Instagram, YouTube, Facebook, Threads, Bluesky and X — now or on a schedule.",
   "author": {
     "name": "Endless River",
@@ -8,7 +8,7 @@
     "url": "https://weldergtm.com"
   },
   "homepage": "https://weldergtm.com",
-  "repository": "https://github.com/smvls/welder-plugins",
+  "repository": "https://github.com/Endless-River-Labs/welder-plugins",
   "license": "MIT",
   "keywords": [
     "autoposting",
